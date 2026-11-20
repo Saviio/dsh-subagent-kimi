@@ -9,7 +9,7 @@ Each delegation starts a fresh Kimi process and ACP session in the selected work
 ## Requirements
 
 - Node.js 24.9.0 or later.
-- DeepSeek Harness `>=0.2.1-rc.2 <0.3.0`; both `0.2.1-rc.2` and `0.2.1-rc.3` are verified.
+- DeepSeek Harness `>=0.2.1-rc.2 <0.3.0 || >=0.2.2-rc.5 <0.3.0`; `0.2.1-rc.2`, `0.2.1-rc.3`, and `0.2.2-rc.5` are verified.
 - Kimi Code CLI available as `kimi` on `PATH`, with authentication and provider settings configured through Kimi. Version 2.3.1 is the verified baseline; using the current release is recommended.
 
 Install or upgrade Kimi, then check its version and authentication:
@@ -108,7 +108,7 @@ The provider advertises no optional start capabilities and does not inherit the 
 - There is no built-in wall-clock timeout and no rollback of files or external systems changed before cancellation.
 - Native Kimi settings, hooks, skills, and account state can affect the child. Use an explicit isolated `KIMI_CODE_HOME` in `env` when deployment policy requires a separate Kimi home, and configure authentication there separately.
 - The user owns Kimi installation and upgrades. The `PATH` visible to DSH must resolve to a compatible Kimi CLI. Version 2.3.1 is verified; older versions are not blocked explicitly, but must support the ACP methods used by this provider.
-- Compatibility is based on Kimi Code CLI 2.3.1, ACP SDK 1.4.0, and DeepSeek Harness `>=0.2.1-rc.2 <0.3.0`. Both DSH `0.2.1-rc.2` and `0.2.1-rc.3` are verified. Upgrade Kimi or DSH beyond these baselines only after rerunning protocol and real-product verification.
+- Compatibility is based on Kimi Code CLI 2.3.1, ACP SDK 1.4.0, and DeepSeek Harness `>=0.2.1-rc.2 <0.3.0 || >=0.2.2-rc.5 <0.3.0`. DSH `0.2.1-rc.2`, `0.2.1-rc.3`, and `0.2.2-rc.5` are verified. Upgrade Kimi or DSH beyond these baselines only after rerunning protocol and real-product verification.
 
 ## Development
 

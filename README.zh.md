@@ -9,7 +9,7 @@
 ## 环境要求
 
 - Node.js 24.9.0 或更高版本。
-- DeepSeek Harness `>=0.2.1-rc.2 <0.3.0`，已验证 `0.2.1-rc.2` 和 `0.2.1-rc.3`。
+- DeepSeek Harness `>=0.2.1-rc.2 <0.3.0 || >=0.2.2-rc.5 <0.3.0`，已验证 `0.2.1-rc.2`、`0.2.1-rc.3` 和 `0.2.2-rc.5`。
 - 可通过 `PATH` 找到 Kimi Code CLI（`kimi`），并已在 Kimi 中配置认证和模型提供商。已验证版本为 2.3.1，建议使用当前发布版。
 
 安装或升级 Kimi，然后检查版本和认证：
@@ -108,7 +108,7 @@ Provider 不继承父对话，也不声明任何可选 start capabilities。需�
 - 没有内置墙钟超时，也不会回滚取消前已经发生的文件或外部系统副作用。
 - Kimi 原生设置、hooks、skills 和账号状态会影响子进程。部署策略需要独立 Kimi home 时，可在 `env` 中显式设置 `KIMI_CODE_HOME`，并在该 home 中单独配置认证。
 - 用户负责 Kimi 的安装和升级。DSH 可见的 `PATH` 必须解析到兼容的 Kimi CLI。已验证版本为 2.3.1；旧版本不会被显式拒绝，但必须支持本插件使用的 ACP 方法。
-- 兼容基线为 Kimi Code CLI 2.3.1、ACP SDK 1.4.0 和 DeepSeek Harness `>=0.2.1-rc.2 <0.3.0`，已验证 DSH `0.2.1-rc.2` 和 `0.2.1-rc.3`。超出这些基线升级 Kimi 或 DSH 后，应重新完成协议和真实产品验证。
+- 兼容基线为 Kimi Code CLI 2.3.1、ACP SDK 1.4.0 和 DeepSeek Harness `>=0.2.1-rc.2 <0.3.0 || >=0.2.2-rc.5 <0.3.0`，已验证 DSH `0.2.1-rc.2`、`0.2.1-rc.3` 和 `0.2.2-rc.5`。超出这些基线升级 Kimi 或 DSH 后，应重新完成协议和真实产品验证。
 
 ## 开发
 
